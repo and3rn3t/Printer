@@ -5,6 +5,7 @@
 //  Created by Matt on 2/11/26.
 //
 
+import SwiftData
 import SwiftUI
 
 /// Browse and search the Printables.com model library.
