@@ -64,15 +64,15 @@ Get system information — model name, firmware version, serial number, WiFi SSI
 
 ```
 → sysinfo
-← sysinfo,Photon Mono X 6K,V0.2.2,00001A9F00030034,andernet,end
+← sysinfo,Photon Mono X 6K,V0.2.2,0000000000000000,MyNetwork,end
 ```
 
 | Field | Example | Description |
 |-------|---------|-------------|
 | 1 | `Photon Mono X 6K` | Model name |
 | 2 | `V0.2.2` | Firmware version |
-| 3 | `00001A9F00030034` | Serial number |
-| 4 | `andernet` | Connected WiFi SSID |
+| 3 | `0000000000000000` | Serial number |
+| 4 | `MyNetwork` | Connected WiFi SSID |
 
 ### `getwifi`
 
@@ -80,7 +80,7 @@ Get the connected WiFi network name.
 
 ```
 → getwifi
-← getwifi,andernet,end
+← getwifi,MyNetwork,end
 ```
 
 ### `getname`
@@ -174,11 +174,13 @@ Photon printers use sliced file formats (`.pwmx`, `.pwma`, etc.) — they **cann
 
 ## Test Printer
 
+Serial, address and WiFi name are examples.
+
 | Property | Value |
 |----------|-------|
 | Model | Photon Mono X 6K |
 | Firmware | V0.2.2 |
-| Serial | 00001A9F00030034 |
-| IP Address | 192.168.1.49 |
+| Serial | 0000000000000000 |
+| IP Address | 192.168.1.100 |
 | Port | 6000 |
-| WiFi | andernet |
+| WiFi | MyNetwork |

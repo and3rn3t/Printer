@@ -361,7 +361,7 @@ actor PhotonPrinterService {
     /// Get system information
     ///
     /// Sends `sysinfo` → receives `sysinfo,<model>,<firmware>,<serial>,<wifi>,end`
-    /// Example: `sysinfo,Photon Mono X 6K,V0.2.2,00001A9F00030034,NetworkName,end`
+    /// Example: `sysinfo,Photon Mono X 6K,V0.2.2,0000000000000000,NetworkName,end`
     func getSystemInfo(ipAddress: String, port: Int = defaultPort) async throws
         -> PhotonSystemInfo
     {

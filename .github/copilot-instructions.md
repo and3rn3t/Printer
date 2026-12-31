@@ -3,7 +3,7 @@
 ## Project Context
 This is a Swift/SwiftUI 3D printing management app for Anycubic printers. It supports iOS 26.2, macOS 26.2, and visionOS 26.2. Users can import 3D models (STL, OBJ, USDZ), convert formats, manage a model library with collections and tags, discover and connect to printers, control print jobs, track inventory, log maintenance, and monitor costs. Personal learning project, not monetized.
 
-The developer's printer is an **Anycubic Photon Mono X 6K** (resin, firmware V0.2.2) at `192.168.1.49:6000` using the ACT protocol.
+The developer's printer is an **Anycubic Photon Mono X 6K** (resin, firmware V0.2.2), reached on port 6000 with the ACT protocol. Its address is not in this repo.
 
 ## Architecture
 - **SwiftData** for persistence with `@Model` classes (`PrintModel`, `PrintJob`, `Printer`, `ModelCollection`, `InventoryItem`, `ResinProfile`, `MaintenanceEvent`, `PrintPhotoLog`, `SavedFilter`)

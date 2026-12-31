@@ -4,7 +4,7 @@
 
 Printer is a SwiftUI 3D printing management app for Anycubic printers. Users import/scan 3D models (STL, OBJ, USDZ), convert between formats, manage a model library with collections and tags, discover and connect to printers over the local network, control print jobs, track inventory, log maintenance, and monitor costs. This is a personal learning project (not monetized).
 
-The developer owns an **Anycubic Photon Mono X 6K** resin printer (firmware V0.2.2) at `192.168.1.49:6000` using the ACT protocol.
+The developer owns an **Anycubic Photon Mono X 6K** resin printer (firmware V0.2.2), reached on port 6000 with the ACT protocol. Its address is not in this repo.
 
 ## Tech Stack
 
