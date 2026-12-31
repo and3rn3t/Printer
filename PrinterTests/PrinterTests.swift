@@ -77,14 +77,14 @@ struct PrintJobTests {
             printerName: "Photon Mono X 6K",
             status: .printing,
             fileName: "cube.pwmx",
-            printerIP: "192.168.1.49",
+            printerIP: "192.168.1.100",
             jobProtocol: "act"
         )
 
         #expect(job.printerName == "Photon Mono X 6K")
         #expect(job.status == .printing)
         #expect(job.fileName == "cube.pwmx")
-        #expect(job.printerIP == "192.168.1.49")
+        #expect(job.printerIP == "192.168.1.100")
         #expect(job.jobProtocol == "act")
     }
 
@@ -148,11 +148,11 @@ struct PrinterModelTests {
     @Test func createPrinterWithDefaults() {
         let printer = Printer(
             name: "My Photon",
-            ipAddress: "192.168.1.49"
+            ipAddress: "192.168.1.100"
         )
 
         #expect(printer.name == "My Photon")
-        #expect(printer.ipAddress == "192.168.1.49")
+        #expect(printer.ipAddress == "192.168.1.100")
         #expect(printer.port == 6000)
         #expect(printer.printerProtocol == .act)
         #expect(printer.manufacturer == "Anycubic")
@@ -218,13 +218,13 @@ struct PhotonProtocolTests {
 
     @Test func parseSysinfoResponse() {
         let result = service.parseResponse(
-            "sysinfo,Photon Mono X 6K,V0.2.2,00001A9F00030034,andernet,end"
+            "sysinfo,Photon Mono X 6K,V0.2.2,0000000000000000,MyNetwork,end"
         )
         #expect(result.count == 4)
         #expect(result[0] == "Photon Mono X 6K")
         #expect(result[1] == "V0.2.2")
-        #expect(result[2] == "00001A9F00030034")
-        #expect(result[3] == "andernet")
+        #expect(result[2] == "0000000000000000")
+        #expect(result[3] == "MyNetwork")
     }
 
     @Test func parseWifiResponse() {
@@ -770,7 +770,7 @@ struct DiscoveredPrinterTests {
         let printer = DiscoveredPrinter(
             id: "serial123",
             name: "Photon Mono X 6K",
-            ipAddress: "192.168.1.49",
+            ipAddress: "192.168.1.100",
             port: 6000,
             manufacturer: "Anycubic",
             model: "Photon Mono X 6K",
@@ -780,7 +780,7 @@ struct DiscoveredPrinterTests {
         )
 
         #expect(printer.name == "Photon Mono X 6K")
-        #expect(printer.ipAddress == "192.168.1.49")
+        #expect(printer.ipAddress == "192.168.1.100")
         #expect(printer.port == 6000)
         #expect(printer.manufacturer == "Anycubic")
         #expect(printer.serialNumber == "serial123")

@@ -294,7 +294,7 @@ struct AddPrinterView: View {
                         }
 
                     if !ipAddress.isEmpty && !isValidIPAddress(ipAddress) {
-                        Label("Enter a valid IPv4 address (e.g. 192.168.1.49)", systemImage: "exclamationmark.triangle")
+                        Label("Enter a valid IPv4 address (e.g. 192.168.1.100)", systemImage: "exclamationmark.triangle")
                             .font(.caption)
                             .foregroundStyle(.orange)
                     }
